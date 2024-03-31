@@ -42,6 +42,14 @@ Para verificar a cobertura de teste do seu código, você pode usar a flag -cove
 
 ```go test -cover```
 
+#### Salvando os resultados...
+
+```go test -coverprofile=cover.txt```
+
+Salvando em um arquivo html(Amo isso):
+
+```go tool cover -html=cover.txt -o cover.html```
+
 #### Benchmarks...
 
 Se você tiver testes de benchmark, pode executá-los usando a opção -bench:
