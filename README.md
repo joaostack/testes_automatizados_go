@@ -12,7 +12,7 @@
 - Crie arquivos de teste com o sufixo _test.go. Dentro desses arquivos, importe o pacote testing e escreva funções de teste que começam com Test. Essas funções devem usar a estrutura *testing.T para relatar falhas nos testes.
 
 #### Exemplo
-```
+```go
 // math_test.go
 package math
 
